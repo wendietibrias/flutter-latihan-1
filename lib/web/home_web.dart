@@ -22,7 +22,7 @@ class _HomeWebState extends State<HomeWeb> {
         iconTheme: IconThemeData(size: 15, color: Colors.black),
       ),
       body: Container(
-        height: 600,
+        height: 400,
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -37,7 +37,7 @@ class _HomeWebState extends State<HomeWeb> {
                 child: CircleAvatar(
                   radius: 100,
                   backgroundColor: Colors.white,
-                  backgroundImage: AssetImage("assets/me.jpg"),
+                  backgroundImage: AssetImage("assets/felix_filbert.jpg"),
                 ),
               ),
             ),
@@ -50,23 +50,23 @@ class _HomeWebState extends State<HomeWeb> {
               child: Column(
                 children: [
                   Text(
-                    "Nama saya adalah wendi",
+                    "FELIX FILBERT",
                     style: GoogleFonts.bonaNova(
                       fontSize: 50,
                       decoration: TextDecoration.underline,
                     ),
                   ),
                   Text(
-                    "NIM saya 23110015",
-                    style: GoogleFonts.vastShadow(fontSize: 25),
+                    "NIM: 23110009",
+                    style: GoogleFonts.vastShadow(fontSize: 20),
                   ),
                    Text(
-                    "Jurusan Sistem dan Teknologi Informasi",
-                    style: GoogleFonts.vastShadow(fontSize: 25),
+                    "Program Studi: Sistem dan Teknologi Informasi",
+                    style: GoogleFonts.vastShadow(fontSize: 20),
                   ),
                    Text(
-                    "Kelas Sore",
-                    style: GoogleFonts.vastShadow(fontSize: 25),
+                    "Kelas: Sore",
+                    style: GoogleFonts.vastShadow(fontSize: 20),
                   ),
                 ],
               ),
