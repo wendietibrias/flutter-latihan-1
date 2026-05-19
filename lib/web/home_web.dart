@@ -50,14 +50,14 @@ class _HomeWebState extends State<HomeWeb> {
               child: Column(
                 children: [
                   Text(
-                    "FELIX FILBERT",
+                    "WENDI",
                     style: GoogleFonts.bonaNova(
                       fontSize: 50,
                       decoration: TextDecoration.underline,
                     ),
                   ),
                   Text(
-                    "NIM: 23110009",
+                    "NIM: 23110015",
                     style: GoogleFonts.vastShadow(fontSize: 20),
                   ),
                    Text(

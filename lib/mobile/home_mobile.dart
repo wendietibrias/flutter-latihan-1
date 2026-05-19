@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'package:my_port_folio/component.dart';
 
 class HomeMobile extends StatefulWidget {
@@ -28,11 +29,65 @@ class _HomeMobileState extends State<HomeMobile> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
-            const Text('You have pushed the button this many times:'),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
+            Container(
+              child:  Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Center(
+                      child: Container(
+                        alignment: AlignmentGeometry.center,
+                        margin: EdgeInsetsGeometry.symmetric(
+                          horizontal: 10,
+                          vertical: 20,
+                        ),
+                        child: CircleAvatar(
+
+                          radius: 102,
+                          backgroundColor: Colors.black,
+                          child: CircleAvatar(
+                            radius: 100,
+                            backgroundColor: Colors.white,
+                            backgroundImage: AssetImage(
+                              "assets/me.jpg",
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
             ),
+            Container(
+              child: Row(
+                children: [
+                   Column(
+                     children: [
+                          Text(
+                            "WENDI",
+                            style: GoogleFonts.bonaNova(
+                              fontSize: 20,
+                              decoration: TextDecoration.underline,
+                            ),
+                          ),
+                          Text(
+                            "NIM: 23110015",
+                            style: GoogleFonts.vastShadow(fontSize: 12),
+                          ),
+                          Text(
+                            "Program Studi: Sistem dan Teknologi Informasi",
+                            style: GoogleFonts.vastShadow(fontSize: 12),
+                          ),
+                          Text(
+                            "Kelas: Sore",
+                            style: GoogleFonts.vastShadow(fontSize: 12),
+                          ),
+                        ],
+                )
+                ],
+              ),
+            )
+           
+             
           ],
         ),
       ),
